@@ -1,0 +1,28 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+      - name: Cache the datasets
+        uses: actions/cache@v6
+        with:
+          path: data/downloads
+          key: datasets-v1
+      - name: Install Python and the packages
+        run: uv sync
+      - name: Lint
+        run: uv run ruff check src
+      - name: Run the checks for everything you've started
+        run: uv run pfz check all --ci

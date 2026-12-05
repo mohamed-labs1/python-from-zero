@@ -1,0 +1,5 @@
+# Write a Docker Compose file that runs two services:
+#   db:  the official postgres image, with a password and a database name set through
+#        environment variables, a volume so the data survives restarts, and a healthcheck.
+#   app: built from this folder's Dockerfile, publishing port 8000, with DATABASE_URL pointing
+#        at the db service, starting only after db is healthy.

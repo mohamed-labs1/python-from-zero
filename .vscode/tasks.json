@@ -1,0 +1,13 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "pfz: check this file",
+            "type": "shell",
+            "command": "uv run pfz check \"${file}\"",
+            "group": {"kind": "test", "isDefault": true},
+            "presentation": {"reveal": "always", "clear": true},
+            "problemMatcher": []
+        }
+    ]
+}
