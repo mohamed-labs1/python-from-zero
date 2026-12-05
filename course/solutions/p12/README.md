@@ -20,11 +20,10 @@ and use Claude when one is configured. The course's checks never call the real A
      belongs to the source's name;
    - `text` is the section's content without the heading line, stripped, never longer than
      `max_chars`: split long sections between paragraphs (at blank lines) where possible;
-   - sections with no text are skipped.
-
-   `load_course(folder=None)` returns the passages of every `.md` file in a folder, with the
-   file's name (such as `m31-l2`) as the source. By default it reads the course's lessons
-   (`course/lessons` in this repository, or the folder in the `LESSONS_DIR` environment variable).
+   - sections with no text are skipped;
+   - `load_course(folder=None)` returns the passages of every `.md` file in a folder, with the
+     file's name (such as `m31-l2`) as the source. By default it reads the course's lessons
+     (`course/lessons` in this repository, or the folder in the `LESSONS_DIR` environment variable).
 2. **Search** (`assistant/search.py`). `Index(passages)` with `search(question, k=4)`, returning
    up to k `(passage, score)` pairs, best first, only those that match at all. Use your BM25
    from exercise m37-e1, over each passage's heading and text.
