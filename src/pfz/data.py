@@ -109,15 +109,23 @@ def _read_idx(path: Path) -> np.ndarray:
 
 
 @cache
-def load_fashion_mnist(split: str = "train") -> tuple[np.ndarray, np.ndarray]:
-    """(images, labels) for split "train" (60,000) or "test" (10,000). Images are uint8 (N, 28, 28)."""
-    if split not in ("train", "test"):
-        raise ValueError('split must be "train" or "test"')
+def _fashion(split: str) -> tuple[np.ndarray, np.ndarray]:
     folder = download_fashion(quiet=True)
     prefix = "train" if split == "train" else "t10k"
     images = _read_idx(folder / f"{prefix}-images-idx3-ubyte.gz")
     labels = _read_idx(folder / f"{prefix}-labels-idx1-ubyte.gz")
     return images, labels
+
+
+def load_fashion_mnist(split: str = "train") -> tuple[np.ndarray, np.ndarray]:
+    """(images, labels) for split "train" (60,000) or "test" (10,000). Images are uint8 (N, 28, 28).
+
+    Downloads the dataset the first time. Each call returns fresh copies you may change freely.
+    """
+    if split not in ("train", "test"):
+        raise ValueError('split must be "train" or "test"')
+    images, labels = _fashion(split)
+    return images.copy(), labels.copy()
 
 
 # ---------- A text corpus: Python's own standard library, from your machine ----------
