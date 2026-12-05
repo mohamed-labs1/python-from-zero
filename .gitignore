@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Your progress file: pfz rebuilds it from your code, so it doesn't need to be committed
+pfz-results.json
+
+# Downloaded and generated data (rebuild with: uv run pfz data)
+data/downloads/
+data/corpus/
+data/runs/
+
+# Secrets and local settings: never commit these
+.env
+.env.*
+!.env.example
+
+# Databases created while you work
+*.db
+*.sqlite3
+
+# Large model files: commit only the small checkpoints that projects ask for
+*.pt
+*.pth
+!projects/p11/checkpoint.pt
+!course/solutions/p11/checkpoint.pt
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
