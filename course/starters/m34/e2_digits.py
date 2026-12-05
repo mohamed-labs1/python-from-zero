@@ -1,6 +1,6 @@
 """Exercise m34-e2: The digits network, in PyTorch
 
-In Module 27 you built a network for the 8 x 8 handwritten digits from scratch in NumPy,
+In Project 9 you built a network for the 8 x 8 handwritten digits from scratch in NumPy,
 forward pass, backward pass and all. Build it again in PyTorch, which does the calculus for
 you and can run on your GPU.
 

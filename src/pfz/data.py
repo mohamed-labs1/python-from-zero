@@ -14,7 +14,7 @@ import numpy as np
 
 from pfz import paths
 
-# ---------- 8 x 8 handwritten digits (the dataset from Modules 26 and 27) ----------
+# ---------- 8 x 8 handwritten digits (the dataset from Project 9) ----------
 
 DIGITS_FILE = Path(__file__).with_name("_data") / "digits.npz"
 

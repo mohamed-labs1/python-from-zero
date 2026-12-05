@@ -76,6 +76,7 @@ def compact(data: dict[str, Any]) -> str:
                 "total": v["total"],
                 "when": v["when"],
                 "sha": v.get("sha", ""),
+                "first_passed": v.get("first_passed", ""),
             }
             for k, v in sorted(data.get("items", {}).items())
         },

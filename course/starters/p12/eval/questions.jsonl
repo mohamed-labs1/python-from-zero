@@ -1,0 +1,30 @@
+{"question": "How do I install uv on Windows?", "lesson": "m29-l1"}
+{"question": "What is the difference between pyproject.toml and uv.lock?", "lesson": "m29-l1"}
+{"question": "What is prompt injection and how do I defend against it?", "lesson": "m37-l2"}
+{"question": "How do I undo a commit that I have already pushed?", "lesson": "m29-l2"}
+{"question": "How do I resolve a merge conflict?", "lesson": "m29-l2"}
+{"question": "How do breakpoints work in the VS Code debugger?", "lesson": "m29-l2"}
+{"question": "How can I find out which function makes my program slow?", "lesson": "m30-l1"}
+{"question": "Why is checking membership in a set faster than in a list?", "lesson": "m30-l1"}
+{"question": "When should I use functools.cache?", "lesson": "m30-l1"}
+{"question": "Why don't threads speed up CPU-bound Python code?", "lesson": "m30-l2"}
+{"question": "Why do I need the __main__ guard with ProcessPoolExecutor on Windows?", "lesson": "m30-l2"}
+{"question": "How do I limit how many asyncio tasks run at the same time?", "lesson": "m30-l2"}
+{"question": "Which HTTP status codes should a client retry?", "lesson": "m31-l1"}
+{"question": "What is exponential backoff?", "lesson": "m31-l1"}
+{"question": "How can I test code that calls an API without using the network?", "lesson": "m31-l1"}
+{"question": "How do I validate a request body in FastAPI?", "lesson": "m31-l2"}
+{"question": "How do I return a 404 error from a FastAPI endpoint?", "lesson": "m31-l2"}
+{"question": "What is the difference between an inner join and a left join?", "lesson": "m32-l1"}
+{"question": "How do I prevent SQL injection?", "lesson": "m32-l1"}
+{"question": "What is the N+1 query problem?", "lesson": "m32-l2"}
+{"question": "How do I change the schema of a database that already holds data?", "lesson": "m32-l2"}
+{"question": "Why should a Docker container not run as root?", "lesson": "m33-l1"}
+{"question": "What goes into a GitHub Actions workflow file?", "lesson": "m33-l2"}
+{"question": "Why do I have to call optimizer.zero_grad in the training loop?", "lesson": "m34-l2"}
+{"question": "How do I move a tensor to the GPU?", "lesson": "m34-l1"}
+{"question": "How do I calculate the output size of a convolution?", "lesson": "m35-l1"}
+{"question": "What is data augmentation and when should I use it?", "lesson": "m35-l2"}
+{"question": "What does the causal mask do in self-attention?", "lesson": "m36-l1"}
+{"question": "What do warm-up and cosine decay do to the learning rate?", "lesson": "m36-l2"}
+{"question": "How do I stream a response from Claude?", "lesson": "m37-l1"}

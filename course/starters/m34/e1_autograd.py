@@ -1,7 +1,8 @@
 """Exercise m34-e1: Gradients by hand and by autograd
 
-In Module 27 you worked out gradients by hand to train a network. PyTorch's **autograd** works
-them out for you. Here you do both, for linear regression, and check that they agree.
+In Module 27 you derived backpropagation and built a miniature autograd, your `Var` class.
+PyTorch's **autograd** is the full-strength version, for whole tensors. Here you compute
+gradients both by hand and with autograd, for linear regression, and check that they agree.
 
 The model predicts `pred = x @ w + b` for inputs `x` of shape (N, D), weights `w` of shape (D,)
 and a bias `b` (a tensor holding one number), and the loss is the mean squared error

@@ -98,14 +98,20 @@ def cmd_check(args: argparse.Namespace) -> int:
         o = checker.run(it, verbose=args.verbose, here=args.here and not many)
         outcomes.append(o)
         checker.show(o, verbose=args.verbose, quiet=many and not args.verbose)
-        before = data["items"].get(it.id, {}).get("status")
+        previous = data["items"].get(it.id, {})
+        before = previous.get("status")
         if o.status != "not-started":
+            # Once an item has passed it stays done on the website, even if you break it later.
+            first_passed = previous.get("first_passed") or (
+                results.now() if o.status == "passed" else ""
+            )
             data["items"][it.id] = {
                 "status": o.status,
                 "passed": o.passed,
                 "total": o.total,
                 "when": results.now(),
                 "sha": results.tests_sha(it.tests),
+                "first_passed": first_passed,
                 "checks": [{"name": c.name, "ok": c.ok} for c in o.checks if not c.skipped],
             }
             if o.status == "passed" and before != "passed" and not many:
